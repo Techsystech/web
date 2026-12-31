@@ -9,7 +9,7 @@
 {
     "name": "Web Responsive",
     "summary": "Responsive web client, community-supported",
-    "version": "18.0.1.0.11",
+    "version": "18.0.1.0.12",
     "category": "Website",
     "website": "https://github.com/OCA/web",
     "author": "LasLabs, Tecnativa, ITerra, Onestein, "
@@ -22,6 +22,7 @@
     "excludes": ["web_enterprise"],
     "data": [
         "views/res_users_views.xml",
+        "data/help.xml",
     ],
     "assets": {
         "web._assets_primary_variables": [

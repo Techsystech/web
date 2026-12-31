@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="help_home_menu" name="Open an app from the Home Menu">
+        <p>
+            Select the grid icon at the top left to open the <strong>Home Menu</strong>.
+            Choose an app from the grid, or type part of its name and select a result.
+        </p>
+        <p>
+            If you cannot find an app, clear the search and check the full grid.
+            Ask your administrator to check your access if the app is still missing.
+        </p>
+    </template>
+</odoo>

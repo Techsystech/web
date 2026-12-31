@@ -1,0 +1,9 @@
+{
+    "topics": {
+        "topic_home_menu": {
+            "name": "Open an app from the Home Menu",
+            "template": "help_home_menu",
+            "groups": ["base.group_user"]
+        }
+    }
+}
